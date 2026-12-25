@@ -1,0 +1,14 @@
+{
+  "fecha_hora": "2026-12-15T19:04:53-05:00",
+  "modo": "fisico",
+  "host": "nano",
+  "sistema": "Ubuntu 20.04.6 LTS",
+  "python": "3.8.10",
+  "pymycobot": "3.7.0",
+  "maquina": "aarch64",
+  "conexion": "UART /dev/ttyTHS1 a 1000000 baudios (Jetson interna del myCobot280)",
+  "disco_libre_gb": 19.69,
+  "conexion_error": "El puerto /dev/ttyTHS1 está ocupado por otro proceso; ciérrelo antes.",
+  "config": "/home/er/IF_P03_kit/config/posturas.json",
+  "config_problemas": []
+}

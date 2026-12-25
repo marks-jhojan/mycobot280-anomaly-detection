@@ -1,0 +1,66 @@
+{
+  "fecha_hora": "2026-12-15T19:06:34-05:00",
+  "modo": "fisico",
+  "host": "nano",
+  "sistema": "Ubuntu 20.04.6 LTS",
+  "python": "3.8.10",
+  "pymycobot": "3.7.0",
+  "maquina": "aarch64",
+  "conexion": "UART /dev/ttyTHS1 a 1000000 baudios (Jetson interna del myCobot280)",
+  "disco_libre_gb": 19.69,
+  "get_angles": [
+    -5.62,
+    6.24,
+    3.42,
+    -11.16,
+    3.77,
+    -64.86
+  ],
+  "lectura_estable": [
+    -5.62,
+    6.24,
+    3.42,
+    -11.16,
+    3.77,
+    -64.86
+  ],
+  "is_power_on": 1,
+  "is_all_servo_enable": 1,
+  "get_error_information": 0,
+  "is_moving": 0,
+  "estado_controlador": {
+    "get_error_information": 0,
+    "is_power_on": 1,
+    "is_all_servo_enable": 1,
+    "is_paused": 1,
+    "is_moving": 0,
+    "get_fresh_mode": 0,
+    "get_servo_status": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "get_servo_temps": [
+      41,
+      38,
+      36,
+      37,
+      34,
+      42
+    ],
+    "get_servo_voltages": [
+      12.1,
+      12.1,
+      12.2,
+      8.0,
+      7.7,
+      7.7
+    ]
+  },
+  "latencia_get_angles_s": 0.018,
+  "config": "/home/er/IF_P03_kit/config/posturas.json",
+  "config_problemas": []
+}

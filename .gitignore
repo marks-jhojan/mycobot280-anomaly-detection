@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+build/
+install/
+.venv/
+.vscode/
+.idea/
+.ipynb_checkpoints/
+slprj/
+*.slxc
+*.asv
+secrets.h
+secrets.yaml

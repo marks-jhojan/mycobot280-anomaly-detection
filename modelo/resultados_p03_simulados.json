@@ -1,0 +1,54 @@
+{
+  "datos_simulados": true,
+  "sha256": {
+    "p03_movimientos.csv": "aaf43775f236c9672233d1f9ba1ff133bde17727cbad06db7f07050e6ad99804",
+    "p03_trayectorias.csv": "e072ed0e65d62dcd037b033c072fe4a1ec32c4042038695b75266f3d994d4bd9"
+  },
+  "n": {
+    "train": 72,
+    "test": 32
+  },
+  "seleccion": {
+    "k": 2.5,
+    "max_depth": 3,
+    "min_samples_leaf": 3,
+    "f1_cv_umbral": 0.8512820512820514,
+    "f1_cv_arbol": 1.0
+  },
+  "test": {
+    "Umbral de duración": {
+      "TP": 12.0,
+      "FN": 4.0,
+      "FP": 1.0,
+      "TN": 15.0,
+      "sensibilidad": 0.75,
+      "falsas_alarmas": 0.0625,
+      "precision": 0.9230769230769231,
+      "f1": 0.8275862068965517,
+      "exactitud": 0.84375
+    },
+    "Árbol de decisión": {
+      "TP": 16.0,
+      "FN": 0.0,
+      "FP": 0.0,
+      "TN": 16.0,
+      "sensibilidad": 1.0,
+      "falsas_alarmas": 0.0,
+      "precision": 1.0,
+      "f1": 1.0,
+      "exactitud": 1.0
+    }
+  },
+  "mcnemar": {
+    "arbol_mejor": 5,
+    "umbral_mejor": 0,
+    "p": 0.0625
+  },
+  "reglas_arbol": "|--- dur_rel <= 0.191\n|   |--- dur_rel <= -0.083\n|   |   |--- class: 1\n|   |--- dur_rel >  -0.083\n|   |   |--- error_final_deg <= 4.080\n|   |   |   |--- class: 0\n|   |   |--- error_final_deg >  4.080\n|   |   |   |--- class: 1\n|--- dur_rel >  0.191\n|   |--- class: 1\n",
+  "versiones": {
+    "python": "3.12.3",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "descripcion": "Parámetros de la campaña P03. Cualquier cambio exige nueva validación docente.",
+  "velocidad_nominal": 30,
+  "velocidad_lenta": 20,
+  "velocidad_rapida": 40,
+  "velocidad_maxima_permitida": 40,
+  "nota_velocidades": "20 y 40 fueron aprobadas por el docente en el interciclo; 30 (nominal) queda entre ambas.",
+  "punto_intermedio": {
+    "articulacion": 1,
+    "rebase_deg": 15,
+    "nota": "Las articulaciones van al punto medio entre origen y destino, excepto J1 (base), que rebasa 15° el intervalo origen-destino."
+  },
+  "desviacion_final": {
+    "articulacion": 5,
+    "magnitud_deg": 8,
+    "nota": "El destino se desplaza ±8° en J5 (muñeca). J5 varía menos de 4° entre posturas, así que casi no cambia la duración."
+  },
+  "max_variacion_deg": 20,
+  "margen_limites_deg": 10,
+  "tolerancia_paso_intermedio_deg": 5.0,
+  "validado_docente": false,
+  "validacion_docente": {
+    "docente": "",
+    "fecha_hora": "",
+    "observaciones": ""
+  }
+}

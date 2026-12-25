@@ -1,0 +1,208 @@
+{
+  "datos_simulados": false,
+  "sha256": {
+    "p03_movimientos.csv": "a625e9ebdd8e38c088a48034321f8d68d01a700c616cdfe21861b440d098391b",
+    "p03_trayectorias.csv": "5b07d2f34ea90e84eab845fa2ca3c6435e9939ec342afdf763779ed083857740"
+  },
+  "n": {
+    "train": 72,
+    "test": 32
+  },
+  "seleccion": {
+    "k": 1.5,
+    "max_depth": 3,
+    "min_samples_leaf": 1,
+    "f1_cv_umbral": 0.6711538461538462,
+    "f1_cv_arbol": 0.96875
+  },
+  "test": {
+    "Umbral de duración": {
+      "TP": 12.0,
+      "FN": 4.0,
+      "FP": 2.0,
+      "TN": 14.0,
+      "sensibilidad": 0.75,
+      "falsas_alarmas": 0.125,
+      "precision": 0.8571428571428571,
+      "f1": 0.8,
+      "exactitud": 0.8125
+    },
+    "Árbol de decisión": {
+      "TP": 15.0,
+      "FN": 1.0,
+      "FP": 2.0,
+      "TN": 14.0,
+      "sensibilidad": 0.9375,
+      "falsas_alarmas": 0.125,
+      "precision": 0.8823529411764706,
+      "f1": 0.9090909090909091,
+      "exactitud": 0.90625
+    }
+  },
+  "mcnemar": {
+    "arbol_mejor": 5,
+    "umbral_mejor": 2,
+    "p": 0.453125
+  },
+  "reglas_arbol": "|--- dur_rel <= 0.121\n|   |--- vel_pico_rel <= 0.105\n|   |   |--- error_final_deg <= 4.610\n|   |   |   |--- class: 0\n|   |   |--- error_final_deg >  4.610\n|   |   |   |--- class: 1\n|   |--- vel_pico_rel >  0.105\n|   |   |--- error_final_deg <= 0.895\n|   |   |   |--- class: 0\n|   |   |--- error_final_deg >  0.895\n|   |   |   |--- class: 1\n|--- dur_rel >  0.121\n|   |--- vel_pico_rel <= -0.425\n|   |   |--- class: 0\n|   |--- vel_pico_rel >  -0.425\n|   |   |--- rebase_deg <= 0.395\n|   |   |   |--- class: 1\n|   |   |--- rebase_deg >  0.395\n|   |   |   |--- class: 1\n",
+  "versiones": {
+    "python": "3.10.12",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "sensibilidad_sin_imprecisos": {
+    "criterio_incertidumbre_s": 0.5,
+    "retirados": [
+      "R0-M05",
+      "R0-M08",
+      "R2-M13",
+      "R5-M08",
+      "R6-M04",
+      "R6-M14"
+    ],
+    "seleccion": {
+      "k": 2.5,
+      "max_depth": 3,
+      "min_samples_leaf": 3
+    },
+    "test": {
+      "Umbral de duración": {
+        "TP": 10.0,
+        "FN": 4.0,
+        "FP": 1.0,
+        "TN": 14.0,
+        "sensibilidad": 0.7142857142857143,
+        "falsas_alarmas": 0.06666666666666667,
+        "precision": 0.9090909090909091,
+        "f1": 0.8,
+        "exactitud": 0.8275862068965517
+      },
+      "Árbol de decisión": {
+        "TP": 14.0,
+        "FN": 0.0,
+        "FP": 1.0,
+        "TN": 14.0,
+        "sensibilidad": 1.0,
+        "falsas_alarmas": 0.06666666666666667,
+        "precision": 0.9333333333333333,
+        "f1": 0.9655172413793104,
+        "exactitud": 0.9655172413793104
+      }
+    }
+  },
+  "segunda_campana": {
+    "sha256": {
+      "p03_movimientos.csv": "e2d3b8e028b2857b84767abb85d3c030455189fa0842bd70eb8c74db77d53bb2",
+      "p03_trayectorias.csv": "4a48911aaa1cfedb39a293589144483429a3ad9c9a45b34cff79b7bae1529378"
+    },
+    "Modelo principal (104 movimientos de la primera campaña)": {
+      "test": {
+        "Umbral de duración": {
+          "TP": 30.0,
+          "FN": 18.0,
+          "FP": 2.0,
+          "TN": 54.0,
+          "sensibilidad": 0.625,
+          "falsas_alarmas": 0.03571428571428571,
+          "precision": 0.9375,
+          "f1": 0.75,
+          "exactitud": 0.8076923076923077
+        },
+        "Árbol de decisión": {
+          "TP": 48.0,
+          "FN": 0.0,
+          "FP": 0.0,
+          "TN": 56.0,
+          "sensibilidad": 1.0,
+          "falsas_alarmas": 0.0,
+          "precision": 1.0,
+          "f1": 1.0,
+          "exactitud": 1.0
+        }
+      },
+      "detectados_por_tipo": {
+        "n": {
+          "N": 56,
+          "V-": 12,
+          "V+": 12,
+          "W": 12,
+          "D": 12
+        },
+        "Umbral de duración": {
+          "N": 2,
+          "V-": 9,
+          "V+": 7,
+          "W": 12,
+          "D": 2
+        },
+        "Árbol de decisión": {
+          "N": 0,
+          "V-": 12,
+          "V+": 12,
+          "W": 12,
+          "D": 12
+        }
+      },
+      "mcnemar": [
+        20,
+        0,
+        1.9073486328125e-06
+      ]
+    },
+    "Modelo sin mediciones imprecisas": {
+      "test": {
+        "Umbral de duración": {
+          "TP": 35.0,
+          "FN": 13.0,
+          "FP": 0.0,
+          "TN": 56.0,
+          "sensibilidad": 0.7291666666666666,
+          "falsas_alarmas": 0.0,
+          "precision": 1.0,
+          "f1": 0.8433734939759037,
+          "exactitud": 0.875
+        },
+        "Árbol de decisión": {
+          "TP": 48.0,
+          "FN": 0.0,
+          "FP": 2.0,
+          "TN": 54.0,
+          "sensibilidad": 1.0,
+          "falsas_alarmas": 0.03571428571428571,
+          "precision": 0.96,
+          "f1": 0.9795918367346939,
+          "exactitud": 0.9807692307692307
+        }
+      },
+      "detectados_por_tipo": {
+        "n": {
+          "N": 56,
+          "V-": 12,
+          "V+": 12,
+          "W": 12,
+          "D": 12
+        },
+        "Umbral de duración": {
+          "N": 0,
+          "V-": 12,
+          "V+": 11,
+          "W": 12,
+          "D": 0
+        },
+        "Árbol de decisión": {
+          "N": 2,
+          "V-": 12,
+          "V+": 12,
+          "W": 12,
+          "D": 12
+        }
+      },
+      "mcnemar": [
+        13,
+        2,
+        0.00738525390625
+      ]
+    }
+  }
+}

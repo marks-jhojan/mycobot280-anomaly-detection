@@ -1,0 +1,96 @@
+{
+  "descripcion": "Posturas P0-P3 y velocidades V1=20 y V2=40 del mismo myCobot del interciclo G01, validadas por el docente el 16/11/2026. En el interciclo se usó por Ethernet (IP 192.168.137.251); por Wi-Fi tiene una IP terminada en .22. Si se cambia una postura, se pierde su validación.",
+  "puerto": "/dev/ttyTHS1",
+  "baudrate": 1000000,
+  "limites_deg": [
+    [
+      -168,
+      168
+    ],
+    [
+      -135,
+      135
+    ],
+    [
+      -150,
+      150
+    ],
+    [
+      -145,
+      145
+    ],
+    [
+      -155,
+      160
+    ],
+    [
+      -180,
+      180
+    ]
+  ],
+  "tolerancia_deg": 3.0,
+  "confirmaciones_llegada": 3,
+  "plazo_s": 60,
+  "separacion_minima_deg": 10,
+  "pausa_entre_movimientos_s": 1.5,
+  "posturas": {
+    "P0": {
+      "angulos_deg": [
+        1.58,
+        -2.81,
+        -1.75,
+        -0.57,
+        -1.1,
+        -18.63
+      ],
+      "registrada": "indicada_docente 2026-11-16T10:03:43-05:00",
+      "validada_docente": true
+    },
+    "P1": {
+      "angulos_deg": [
+        64.42,
+        -50.27,
+        -25.31,
+        -29.53,
+        1.84,
+        27.5
+      ],
+      "registrada": "indicada_docente 2026-11-16T10:03:43-05:00",
+      "validada_docente": true
+    },
+    "P2": {
+      "angulos_deg": [
+        -30.58,
+        -51.94,
+        -13.18,
+        -36.12,
+        0.7,
+        -65.91
+      ],
+      "registrada": "indicada_docente 2026-11-16T10:03:43-05:00",
+      "validada_docente": true
+    },
+    "P3": {
+      "angulos_deg": [
+        12.83,
+        -36.56,
+        -37.7,
+        2.28,
+        2.81,
+        -23.55
+      ],
+      "registrada": "indicada_docente 2026-11-16T10:03:43-05:00",
+      "validada_docente": true
+    }
+  },
+  "velocidades_api": {
+    "V1": 20,
+    "V2": 40
+  },
+  "velocidades_validadas_docente": true,
+  "validacion_docente": {
+    "docente": "[nombre omitido]",
+    "fecha_hora": "2026-11-16T11:14:45-05:00",
+    "observaciones": "Aprobó sin observaciones las 4 posturas y las velocidades 20 y 40, en respuesta al video de la prueba supervisada enviado a las 10:31. La campaña oficial (10:56-10:58) se ejecutó con esta validación pendiente."
+  }
+}

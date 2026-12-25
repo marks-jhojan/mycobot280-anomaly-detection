@@ -1,0 +1,400 @@
+
+##### 2026-12-15T17:58:50-05:00  00b_home.py --mover
+Actual  : [63.45, -51.15, -25.75, -30.32, 1.23, 26.63]
+Destino : [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] (ceros)
+Cambio  : [-63.5, 51.1, 25.8, 30.3, -1.2, -26.6] a velocidad 20
+Estado  : alimentado, servos habilitados, sin error y en reposo
+En destino: [0.87, 0.0, -0.61, -1.4, 0.26, 0.7] (error máximo 1.40°, 2.47 s)
+
+##### 2026-12-15T17:58:59-05:00  02_adquisicion_p03.py --ronda 1 2 --auto --ensayo
+*** ENSAYO: robot real sin validación docente; datos_ensayo/ NO es entregable ***
+
+=== Ronda 1 (TRAIN): 16 movimientos pendientes ===
+
+El brazo no está en P0. Posicionamiento previo (no se registra como dato).
+  actual  : [1.1, -0.5, -0.6, -1.4, 0.1, 0.7]
+  destino : [1.58, -2.81, -1.75, -0.57, -1.1, -18.63]
+R1-M01  P0-P1  W    v=30 ... 3.420 s  (77 lecturas)
+R1-M02  P1-P2  N    v=30 ... 2.553 s  (52 lecturas)
+R1-M03  P2-P3  W    v=30 ... 2.833 s  (70 lecturas)
+R1-M04  P3-P0  D    v=30 ... 1.087 s  (27 lecturas)
+R1-M05  P0-P1  N    v=30 ... 1.734 s  (32 lecturas)
+R1-M06  P1-P2  N    v=30 ... 2.483 s  (49 lecturas)
+R1-M07  P2-P3  N    v=30 ... 1.389 s  (28 lecturas)
+R1-M08  P3-P0  W    v=30 ... 2.133 s  (62 lecturas)
+R1-M09  P0-P1  V+   v=40 ... 1.471 s  (29 lecturas)
+R1-M10  P1-P2  V-   v=20 ... 3.591 s  (72 lecturas)
+R1-M11  P2-P3  V-   v=20 ... 1.759 s  (34 lecturas)
+R1-M12  P3-P0  N    v=30 ... 1.101 s  (21 lecturas)
+R1-M13  P0-P1  N    v=30 ... 1.733 s  (37 lecturas)
+R1-M14  P1-P2  V+   v=40 ... 2.067 s  (41 lecturas)
+R1-M15  P2-P3  N    v=30 ... 1.293 s  (22 lecturas)
+R1-M16  P3-P0  N    v=30 ... 1.105 s  (24 lecturas)
+Ronda 1 completa: 16 movimientos válidos.
+
+=== Ronda 2 (TRAIN): 16 movimientos pendientes ===
+R2-M01  P0-P1  D    v=30 ... 1.782 s  (28 lecturas)
+R2-M02  P1-P2  D    v=30 ... 2.437 s  (47 lecturas)
+R2-M03  P2-P3  N    v=30 ... 1.309 s  (24 lecturas)
+R2-M04  P3-P0  N    v=30 ... 1.113 s  (26 lecturas)
+R2-M05  P0-P1  N    v=30 ... 1.769 s  (30 lecturas)
+R2-M06  P1-P2  N    v=30 ... 2.476 s  (47 lecturas)
+R2-M07  P2-P3  N    v=30 ... FALLIDO
+   Sin respuesta de GET_ANGLES en 80 ms Reintento 1 de 4.
+
+El brazo no está en P2. Posicionamiento previo (no se registra como dato).
+  actual  : [12.2, -38.8, -38.3, 0.5, 3.4, -24.2]
+  destino : [-30.58, -51.94, -13.18, -36.12, 0.7, -65.91]
+R2-M07  P2-P3  N    v=30 ... 1.325 s  (26 lecturas)
+R2-M08  P3-P0  V+   v=40 ... 1.059 s  (22 lecturas)
+R2-M09  P0-P1  N    v=30 ... 1.773 s  (36 lecturas)
+R2-M10  P1-P2  W    v=30 ... 4.637 s  (94 lecturas)
+R2-M11  P2-P3  V+   v=40 ... 1.118 s  (20 lecturas)
+R2-M12  P3-P0  N    v=30 ... 1.093 s  (24 lecturas)
+R2-M13  P0-P1  V-   v=20 ... 2.408 s  (39 lecturas)
+R2-M14  P1-P2  N    v=30 ... 2.456 s  (36 lecturas)
+R2-M15  P2-P3  D    v=30 ... 1.304 s  (24 lecturas)
+R2-M16  P3-P0  V-   v=20 ... 1.473 s  (26 lecturas)
+Ronda 2 completa: 16 movimientos válidos.
+
+Movimientos válidos acumulados: 32 / 104. Archivo: /home/er/IF_P03_kit/datos_ensayo/p03_movimientos.csv
+
+##### 2026-12-15T18:31:14-05:00  00b_home.py --mover
+Actual  : [2.1, -3.33, -2.28, -1.66, -0.61, -19.24]
+Destino : [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] (ceros)
+Cambio  : [-2.1, 3.3, 2.3, 1.7, 0.6, 19.2] a velocidad 20
+Estado  : alimentado, servos habilitados, sin error y en reposo
+En destino: [0.96, -0.7, -0.87, -1.66, -0.7, -0.79] (error máximo 1.66°, 0.82 s)
+
+##### 2026-12-15T18:32:40-05:00  02_adquisicion_p03.py --todas --auto
+
+=== Ronda 0 (TRAIN): 8 movimientos pendientes ===
+
+El brazo no está en P0. Posicionamiento previo (no se registra como dato).
+  actual  : [0.9, -0.7, -0.9, -1.6, -0.7, -0.8]
+  destino : [1.58, -2.81, -1.75, -0.57, -1.1, -18.63]
+R0-M01  P0-P1  N    v=30 ... 1.741 s  (42 lecturas)
+R0-M02  P1-P2  N    v=30 ... 2.458 s  (40 lecturas)
+R0-M03  P2-P3  N    v=30 ... 1.309 s  (22 lecturas)
+R0-M04  P3-P0  N    v=30 ... 1.157 s  (20 lecturas)
+R0-M05  P0-P1  N    v=30 ... 2.625 s  (26 lecturas)
+R0-M06  P1-P2  N    v=30 ... 2.453 s  (40 lecturas)
+R0-M07  P2-P3  N    v=30 ... 1.317 s  (23 lecturas)
+R0-M08  P3-P0  N    v=30 ... 1.904 s  (14 lecturas)
+Ronda 0 completa: 8 movimientos válidos.
+
+=== Ronda 1 (TRAIN): 16 movimientos pendientes ===
+R1-M01  P0-P1  W    v=30 ... 3.313 s  (67 lecturas)
+R1-M02  P1-P2  N    v=30 ... 2.445 s  (44 lecturas)
+R1-M03  P2-P3  W    v=30 ... 3.028 s  (70 lecturas)
+R1-M04  P3-P0  D    v=30 ... 1.133 s  (24 lecturas)
+R1-M05  P0-P1  N    v=30 ... 1.811 s  (29 lecturas)
+R1-M06  P1-P2  N    v=30 ... 2.501 s  (47 lecturas)
+R1-M07  P2-P3  N    v=30 ... 1.369 s  (27 lecturas)
+R1-M08  P3-P0  W    v=30 ... 2.285 s  (68 lecturas)
+R1-M09  P0-P1  V+   v=40 ... 1.569 s  (29 lecturas)
+R1-M10  P1-P2  V-   v=20 ... 3.557 s  (70 lecturas)
+R1-M11  P2-P3  V-   v=20 ... 1.737 s  (34 lecturas)
+R1-M12  P3-P0  N    v=30 ... 1.073 s  (15 lecturas)
+R1-M13  P0-P1  N    v=30 ... 1.737 s  (30 lecturas)
+R1-M14  P1-P2  V+   v=40 ... 2.073 s  (34 lecturas)
+R1-M15  P2-P3  N    v=30 ... 1.317 s  (32 lecturas)
+R1-M16  P3-P0  N    v=30 ... 1.165 s  (25 lecturas)
+Ronda 1 completa: 16 movimientos válidos.
+
+=== Ronda 2 (TRAIN): 16 movimientos pendientes ===
+R2-M01  P0-P1  D    v=30 ... 1.741 s  (39 lecturas)
+R2-M02  P1-P2  D    v=30 ... 2.508 s  (47 lecturas)
+R2-M03  P2-P3  N    v=30 ... 1.300 s  (21 lecturas)
+R2-M04  P3-P0  N    v=30 ... 1.129 s  (26 lecturas)
+R2-M05  P0-P1  N    v=30 ... 1.729 s  (35 lecturas)
+R2-M06  P1-P2  N    v=30 ... 2.501 s  (41 lecturas)
+R2-M07  P2-P3  N    v=30 ... 1.309 s  (26 lecturas)
+R2-M08  P3-P0  V+   v=40 ... 0.974 s  (24 lecturas)
+R2-M09  P0-P1  N    v=30 ... 1.788 s  (34 lecturas)
+R2-M10  P1-P2  W    v=30 ... 4.625 s  (96 lecturas)
+R2-M11  P2-P3  V+   v=40 ... 1.109 s  (23 lecturas)
+R2-M12  P3-P0  N    v=30 ... 1.142 s  (25 lecturas)
+R2-M13  P0-P1  V-   v=20 ... 2.793 s  (22 lecturas)
+R2-M14  P1-P2  N    v=30 ... 2.536 s  (41 lecturas)
+R2-M15  P2-P3  D    v=30 ... 1.309 s  (28 lecturas)
+R2-M16  P3-P0  V-   v=20 ... 1.449 s  (31 lecturas)
+Ronda 2 completa: 16 movimientos válidos.
+
+=== Ronda 3 (TRAIN): 16 movimientos pendientes ===
+R3-M01  P0-P1  V-   v=20 ... 2.376 s  (36 lecturas)
+R3-M02  P1-P2  D    v=30 ... 2.492 s  (42 lecturas)
+R3-M03  P2-P3  V+   v=40 ... 1.208 s  (26 lecturas)
+R3-M04  P3-P0  N    v=30 ... 1.148 s  (21 lecturas)
+R3-M05  P0-P1  V+   v=40 ... 1.458 s  (26 lecturas)
+R3-M06  P1-P2  N    v=30 ... 2.433 s  (24 lecturas)
+R3-M07  P2-P3  N    v=30 ... 1.309 s  (25 lecturas)
+R3-M08  P3-P0  W    v=30 ... 2.365 s  (82 lecturas)
+R3-M09  P0-P1  N    v=30 ... 1.696 s  (28 lecturas)
+R3-M10  P1-P2  V+   v=40 ... 2.035 s  (37 lecturas)
+R3-M11  P2-P3  N    v=30 ... 1.293 s  (33 lecturas)
+R3-M12  P3-P0  N    v=30 ... 1.117 s  (20 lecturas)
+R3-M13  P0-P1  N    v=30 ... 1.777 s  (41 lecturas)
+R3-M14  P1-P2  N    v=30 ... 2.475 s  (41 lecturas)
+R3-M15  P2-P3  W    v=30 ... 2.909 s  (81 lecturas)
+R3-M16  P3-P0  V+   v=40 ... 0.979 s  (22 lecturas)
+Ronda 3 completa: 16 movimientos válidos.
+
+=== Ronda 4 (TRAIN): 16 movimientos pendientes ===
+R4-M01  P0-P1  N    v=30 ... 1.769 s  (30 lecturas)
+R4-M02  P1-P2  N    v=30 ... 2.537 s  (49 lecturas)
+R4-M03  P2-P3  D    v=30 ... 1.317 s  (24 lecturas)
+R4-M04  P3-P0  N    v=30 ... 1.125 s  (21 lecturas)
+R4-M05  P0-P1  W    v=30 ... 3.352 s  (78 lecturas)
+R4-M06  P1-P2  V-   v=20 ... 3.461 s  (62 lecturas)
+R4-M07  P2-P3  V-   v=20 ... 1.741 s  (34 lecturas)
+R4-M08  P3-P0  D    v=30 ... 1.212 s  (19 lecturas)
+R4-M09  P0-P1  D    v=30 ... 1.752 s  (36 lecturas)
+R4-M10  P1-P2  W    v=30 ... 4.569 s  (105 lecturas)
+R4-M11  P2-P3  N    v=30 ... 1.333 s  (22 lecturas)
+R4-M12  P3-P0  N    v=30 ... FALLIDO
+   Sin respuesta de GET_ANGLES en 80 ms Reintento 1 de 4.
+
+El brazo no está en P3. Posicionamiento previo (no se registra como dato).
+  actual  : [2.2, -3.3, -2.3, -1.8, -0.9, -19.2]
+  destino : [12.83, -36.56, -37.7, 2.28, 2.81, -23.55]
+R4-M12  P3-P0  N    v=30 ... 1.084 s  (32 lecturas)
+R4-M13  P0-P1  N    v=30 ... 1.809 s  (37 lecturas)
+R4-M14  P1-P2  N    v=30 ... 2.469 s  (45 lecturas)
+R4-M15  P2-P3  N    v=30 ... 1.322 s  (26 lecturas)
+R4-M16  P3-P0  V-   v=20 ... 1.481 s  (29 lecturas)
+Ronda 4 completa: 16 movimientos válidos.
+
+=== Ronda 5 (TEST): 16 movimientos pendientes ===
+R5-M01  P0-P1  W    v=30 ... 3.324 s  (83 lecturas)
+R5-M02  P1-P2  D    v=30 ... 2.453 s  (45 lecturas)
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.8, -52.8, -14.6, -36.9, -6.4, -64.9], a 7.1° del objetivo. Intento 1 de 5.
+R5-M03  P2-P3  N    v=30 ... 1.309 s  (31 lecturas)
+R5-M04  P3-P0  N    v=30 ... 1.160 s  (27 lecturas)
+R5-M05  P0-P1  D    v=30 ... 1.725 s  (33 lecturas)
+R5-M06  P1-P2  N    v=30 ... 2.436 s  (32 lecturas)
+R5-M07  P2-P3  N    v=30 ... 1.320 s  (22 lecturas)
+R5-M08  P3-P0  V-   v=20 ... 2.777 s  (26 lecturas)
+R5-M09  P0-P1  N    v=30 ... 1.730 s  (32 lecturas)
+R5-M10  P1-P2  W    v=30 ... 4.685 s  (122 lecturas)
+R5-M11  P2-P3  D    v=30 ... 1.357 s  (22 lecturas)
+R5-M12  P3-P0  N    v=30 ... 1.150 s  (22 lecturas)
+R5-M13  P0-P1  N    v=30 ... 1.697 s  (33 lecturas)
+R5-M14  P1-P2  N    v=30 ... 2.457 s  (45 lecturas)
+R5-M15  P2-P3  W    v=30 ... 2.903 s  (72 lecturas)
+R5-M16  P3-P0  W    v=30 ... 2.133 s  (69 lecturas)
+Ronda 5 completa: 16 movimientos válidos.
+
+=== Ronda 6 (TEST): 16 movimientos pendientes ===
+R6-M01  P0-P1  N    v=30 ... 1.791 s  (40 lecturas)
+R6-M02  P1-P2  V-   v=20 ... 3.472 s  (63 lecturas)
+R6-M03  P2-P3  V+   v=40 ... 1.157 s  (22 lecturas)
+R6-M04  P3-P0  V+   v=40 ... 1.781 s  (11 lecturas)
+R6-M05  P0-P1  V-   v=20 ... 2.369 s  (45 lecturas)
+R6-M06  P1-P2  V+   v=40 ... 2.106 s  (46 lecturas)
+R6-M07  P2-P3  N    v=30 ... 1.377 s  (25 lecturas)
+R6-M08  P3-P0  N    v=30 ... 1.089 s  (22 lecturas)
+R6-M09  P0-P1  V+   v=40 ... 1.442 s  (24 lecturas)
+R6-M10  P1-P2  N    v=30 ... 2.521 s  (43 lecturas)
+R6-M11  P2-P3  N    v=30 ... 1.310 s  (33 lecturas)
+R6-M12  P3-P0  D    v=30 ... FALLIDO
+   Segmento 1 de 1: brazo quieto en [12.1, -38.8, -38.3, 0.5, 3.5, -24.2], a 36.6° del objetivo. Reintento 1 de 4.
+R6-M12  P3-P0  D    v=30 ... 1.140 s  (23 lecturas)
+R6-M13  P0-P1  N    v=30 ... 1.757 s  (34 lecturas)
+R6-M14  P1-P2  N    v=30 ... 2.878 s  (31 lecturas)
+R6-M15  P2-P3  V-   v=20 ... 1.689 s  (29 lecturas)
+R6-M16  P3-P0  N    v=30 ... 1.089 s  (23 lecturas)
+Ronda 6 completa: 16 movimientos válidos.
+
+Movimientos válidos acumulados: 104 / 104. Archivo: /home/er/IF_P03_kit/datos/p03_movimientos.csv
+
+##### 2026-12-15T18:48:29-05:00  02_adquisicion_p03.py --todas --auto --replica
+
+=== Ronda 0 (TRAIN): 8 movimientos pendientes ===
+R0-M01  P0-P1  N    v=30 ... 1.714 s  (33 lecturas)
+R0-M02  P1-P2  N    v=30 ... 2.455 s  (44 lecturas)
+R0-M03  P2-P3  N    v=30 ... 1.293 s  (19 lecturas)
+R0-M04  P3-P0  N    v=30 ... 1.169 s  (22 lecturas)
+R0-M05  P0-P1  N    v=30 ... 1.833 s  (35 lecturas)
+R0-M06  P1-P2  N    v=30 ... 2.522 s  (36 lecturas)
+R0-M07  P2-P3  N    v=30 ... 1.317 s  (19 lecturas)
+R0-M08  P3-P0  N    v=30 ... 1.113 s  (25 lecturas)
+Ronda 0 completa: 8 movimientos válidos.
+
+=== Ronda 1 (TRAIN): 16 movimientos pendientes ===
+R1-M01  P0-P1  N    v=30 ... 1.784 s  (33 lecturas)
+R1-M02  P1-P2  N    v=30 ... 2.471 s  (49 lecturas)
+R1-M03  P2-P3  N    v=30 ... 1.305 s  (25 lecturas)
+R1-M04  P3-P0  N    v=30 ... 1.183 s  (17 lecturas)
+R1-M05  P0-P1  W    v=30 ... 3.281 s  (80 lecturas)
+R1-M06  P1-P2  N    v=30 ... FALLIDO
+   Llegada imprecisa: 1.02 s sin lecturas útiles (máximo 0.5 s). Reintento 1 de 4.
+
+El brazo no está en P1. Posicionamiento previo (no se registra como dato).
+  actual  : [-29.9, -52.7, -14.6, -36.9, 1.4, -65.0]
+  destino : [64.42, -50.27, -25.31, -29.53, 1.84, 27.5]
+R1-M06  P1-P2  N    v=30 ... 2.449 s  (52 lecturas)
+R1-M07  P2-P3  N    v=30 ... 1.324 s  (21 lecturas)
+R1-M08  P3-P0  N    v=30 ... 1.137 s  (34 lecturas)
+R1-M09  P0-P1  N    v=30 ... 1.744 s  (27 lecturas)
+R1-M10  P1-P2  V+   v=40 ... 2.053 s  (42 lecturas)
+R1-M11  P2-P3  W    v=30 ... 2.882 s  (68 lecturas)
+R1-M12  P3-P0  D    v=30 ... 1.136 s  (31 lecturas)
+R1-M13  P0-P1  D    v=30 ... 1.753 s  (28 lecturas)
+R1-M14  P1-P2  W    v=30 ... 4.661 s  (107 lecturas)
+R1-M15  P2-P3  V-   v=20 ... 1.749 s  (31 lecturas)
+R1-M16  P3-P0  V+   v=40 ... 0.937 s  (17 lecturas)
+Ronda 1 completa: 16 movimientos válidos.
+
+=== Ronda 2 (TRAIN): 16 movimientos pendientes ===
+R2-M01  P0-P1  N    v=30 ... 1.794 s  (36 lecturas)
+R2-M02  P1-P2  V-   v=20 ... 3.490 s  (65 lecturas)
+R2-M03  P2-P3  N    v=30 ... 1.329 s  (34 lecturas)
+R2-M04  P3-P0  N    v=30 ... FALLIDO
+   Llegada imprecisa: 2.02 s sin lecturas útiles (máximo 0.5 s). Reintento 1 de 4.
+
+El brazo no está en P3. Posicionamiento previo (no se registra como dato).
+  actual  : [2.3, -3.3, -2.3, -1.8, -0.8, -19.2]
+  destino : [12.83, -36.56, -37.7, 2.28, 2.81, -23.55]
+R2-M04  P3-P0  N    v=30 ... 1.113 s  (25 lecturas)
+R2-M05  P0-P1  V+   v=40 ... 1.481 s  (29 lecturas)
+R2-M06  P1-P2  N    v=30 ... 2.533 s  (48 lecturas)
+R2-M07  P2-P3  N    v=30 ... 1.350 s  (23 lecturas)
+R2-M08  P3-P0  N    v=30 ... 1.128 s  (18 lecturas)
+R2-M09  P0-P1  N    v=30 ... 1.737 s  (37 lecturas)
+R2-M10  P1-P2  N    v=30 ... 2.481 s  (45 lecturas)
+R2-M11  P2-P3  V+   v=40 ... 1.153 s  (18 lecturas)
+R2-M12  P3-P0  V-   v=20 ... 1.405 s  (35 lecturas)
+R2-M13  P0-P1  V-   v=20 ... 2.401 s  (50 lecturas)
+R2-M14  P1-P2  D    v=30 ... 2.553 s  (45 lecturas)
+R2-M15  P2-P3  D    v=30 ... 1.346 s  (17 lecturas)
+R2-M16  P3-P0  W    v=30 ... 2.061 s  (68 lecturas)
+Ronda 2 completa: 16 movimientos válidos.
+
+=== Ronda 3 (TRAIN): 16 movimientos pendientes ===
+R3-M01  P0-P1  D    v=30 ... FALLIDO
+   Llegada imprecisa: 1.41 s sin lecturas útiles (máximo 0.5 s). Reintento 1 de 4.
+
+El brazo no está en P0. Posicionamiento previo (no se registra como dato).
+  actual  : [63.7, -51.3, -25.9, -30.5, -5.3, 26.7]
+  destino : [1.58, -2.81, -1.75, -0.57, -1.1, -18.63]
+R3-M01  P0-P1  D    v=30 ... 1.780 s  (27 lecturas)
+R3-M02  P1-P2  D    v=30 ... 2.426 s  (25 lecturas)
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 7.4° del objetivo. Intento 1 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 7.4° del objetivo. Intento 2 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 7.4° del objetivo. Intento 3 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 7.4° del objetivo. Intento 4 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 7.4° del objetivo. Intento 5 de 5.
+   Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 7.4° del objetivo. Reintento 1 de 4.
+
+El brazo no está en P1. Posicionamiento previo (no se registra como dato).
+  actual  : [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9]
+  destino : [64.42, -50.27, -25.31, -29.53, 1.84, 27.5]
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 94.3° del objetivo. Intento 1 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 94.3° del objetivo. Intento 2 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 94.3° del objetivo. Intento 3 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 94.3° del objetivo. Intento 4 de 5.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 94.3° del objetivo. Intento 5 de 5.
+
+DETENIDO: Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 94.3° del objetivo.
+El intento quedó en p03_intentos_fallidos.csv. Al repetir la ronda se reposiciona y continúa.
+
+##### 2026-12-15T18:58:38-05:00  00c_reanudar.py
+Antes   : is_paused = 1, error = 0
+Después : is_paused = 0; movimiento al reanudar: 0.0°
+Prueba  : home a velocidad 20
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 64.9° del objetivo. Intento 1 de 2.
+   [auxiliar] Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 64.9° del objetivo. Intento 2 de 2.
+NO RESUELTO: Segmento 1 de 1: brazo quieto en [-29.9, -52.8, -14.6, -36.9, 8.1, -64.9], a 64.9° del objetivo.
+
+##### 2026-12-15T19:06:49-05:00  00b_home.py --mover
+Actual  : [-5.62, 6.24, 3.42, -11.16, 3.77, -64.86]
+Destino : [0.0, 0.0, 0.0, 0.0, 0.0, 0.0] (ceros)
+Cambio  : [5.6, -6.2, -3.4, 11.2, -3.8, 64.9] a velocidad 20
+Estado  : alimentado, servos habilitados, sin error y en reposo
+En destino: [-0.87, 0.35, 0.43, -1.58, 0.61, -0.87] (error máximo 1.58°, 2.49 s)
+
+##### 2026-12-15T19:07:16-05:00  02_adquisicion_p03.py --todas --auto --replica
+Ronda 0 ya completa.
+Ronda 1 ya completa.
+Ronda 2 ya completa.
+
+=== Ronda 3 (TRAIN): 14 movimientos pendientes ===
+
+El brazo no está en P2. Posicionamiento previo (no se registra como dato).
+  actual  : [-0.9, 0.3, 0.4, -1.6, 0.6, -0.9]
+  destino : [-30.58, -51.94, -13.18, -36.12, 0.7, -65.91]
+R3-M03  P2-P3  N    v=30 ... 1.319 s  (24 lecturas)
+R3-M04  P3-P0  D    v=30 ... 1.113 s  (31 lecturas)
+R3-M05  P0-P1  N    v=30 ... 1.806 s  (35 lecturas)
+R3-M06  P1-P2  N    v=30 ... 2.529 s  (50 lecturas)
+R3-M07  P2-P3  W    v=30 ... 2.878 s  (89 lecturas)
+R3-M08  P3-P0  N    v=30 ... 1.168 s  (23 lecturas)
+R3-M09  P0-P1  N    v=30 ... 1.738 s  (26 lecturas)
+R3-M10  P1-P2  N    v=30 ... 2.465 s  (49 lecturas)
+R3-M11  P2-P3  D    v=30 ... 1.317 s  (30 lecturas)
+R3-M12  P3-P0  W    v=30 ... 2.176 s  (68 lecturas)
+R3-M13  P0-P1  W    v=30 ... 3.409 s  (97 lecturas)
+R3-M14  P1-P2  V+   v=40 ... 2.029 s  (42 lecturas)
+R3-M15  P2-P3  N    v=30 ... 1.293 s  (22 lecturas)
+R3-M16  P3-P0  N    v=30 ... 1.112 s  (27 lecturas)
+Ronda 3 completa: 16 movimientos válidos.
+
+=== Ronda 4 (TRAIN): 16 movimientos pendientes ===
+R4-M01  P0-P1  N    v=30 ... 1.771 s  (36 lecturas)
+R4-M02  P1-P2  V-   v=20 ... 3.541 s  (74 lecturas)
+R4-M03  P2-P3  N    v=30 ... 1.307 s  (27 lecturas)
+R4-M04  P3-P0  V-   v=20 ... 1.480 s  (36 lecturas)
+R4-M05  P0-P1  V+   v=40 ... 1.435 s  (31 lecturas)
+R4-M06  P1-P2  N    v=30 ... 2.468 s  (54 lecturas)
+R4-M07  P2-P3  V-   v=20 ... 1.736 s  (37 lecturas)
+R4-M08  P3-P0  N    v=30 ... 1.146 s  (23 lecturas)
+R4-M09  P0-P1  N    v=30 ... 1.769 s  (45 lecturas)
+R4-M10  P1-P2  N    v=30 ... 2.520 s  (54 lecturas)
+R4-M11  P2-P3  V+   v=40 ... 1.142 s  (25 lecturas)
+R4-M12  P3-P0  V+   v=40 ... 1.000 s  (19 lecturas)
+R4-M13  P0-P1  V-   v=20 ... 2.492 s  (48 lecturas)
+R4-M14  P1-P2  W    v=30 ... 4.611 s  (105 lecturas)
+R4-M15  P2-P3  N    v=30 ... 1.327 s  (37 lecturas)
+R4-M16  P3-P0  N    v=30 ... 1.140 s  (23 lecturas)
+Ronda 4 completa: 16 movimientos válidos.
+
+=== Ronda 5 (TEST): 16 movimientos pendientes ===
+R5-M01  P0-P1  W    v=30 ... 3.398 s  (89 lecturas)
+R5-M02  P1-P2  N    v=30 ... 2.524 s  (54 lecturas)
+R5-M03  P2-P3  V+   v=40 ... 1.148 s  (28 lecturas)
+R5-M04  P3-P0  W    v=30 ... 2.164 s  (69 lecturas)
+R5-M05  P0-P1  N    v=30 ... 1.785 s  (38 lecturas)
+R5-M06  P1-P2  W    v=30 ... 4.632 s  (116 lecturas)
+R5-M07  P2-P3  N    v=30 ... 1.305 s  (28 lecturas)
+R5-M08  P3-P0  D    v=30 ... 1.154 s  (23 lecturas)
+R5-M09  P0-P1  N    v=30 ... 1.777 s  (39 lecturas)
+R5-M10  P1-P2  D    v=30 ... 2.561 s  (63 lecturas)
+R5-M11  P2-P3  W    v=30 ... 2.902 s  (84 lecturas)
+R5-M12  P3-P0  N    v=30 ... 1.157 s  (17 lecturas)
+R5-M13  P0-P1  V-   v=20 ... 2.440 s  (44 lecturas)
+R5-M14  P1-P2  N    v=30 ... 2.543 s  (56 lecturas)
+R5-M15  P2-P3  N    v=30 ... 1.322 s  (31 lecturas)
+R5-M16  P3-P0  N    v=30 ... 1.137 s  (26 lecturas)
+Ronda 5 completa: 16 movimientos válidos.
+
+=== Ronda 6 (TEST): 16 movimientos pendientes ===
+R6-M01  P0-P1  N    v=30 ... 1.754 s  (39 lecturas)
+R6-M02  P1-P2  N    v=30 ... 2.524 s  (57 lecturas)
+R6-M03  P2-P3  N    v=30 ... 1.299 s  (28 lecturas)
+R6-M04  P3-P0  V-   v=20 ... 1.503 s  (35 lecturas)
+R6-M05  P0-P1  N    v=30 ... 1.771 s  (37 lecturas)
+R6-M06  P1-P2  N    v=30 ... 2.461 s  (48 lecturas)
+R6-M07  P2-P3  V-   v=20 ... 1.807 s  (41 lecturas)
+R6-M08  P3-P0  V+   v=40 ... 1.049 s  (26 lecturas)
+R6-M09  P0-P1  V+   v=40 ... 1.476 s  (35 lecturas)
+R6-M10  P1-P2  V-   v=20 ... 3.495 s  (73 lecturas)
+R6-M11  P2-P3  N    v=30 ... 1.345 s  (25 lecturas)
+R6-M12  P3-P0  N    v=30 ... 1.154 s  (20 lecturas)
+R6-M13  P0-P1  D    v=30 ... 1.744 s  (33 lecturas)
+R6-M14  P1-P2  V+   v=40 ... 2.080 s  (47 lecturas)
+R6-M15  P2-P3  D    v=30 ... 1.308 s  (30 lecturas)
+R6-M16  P3-P0  N    v=30 ... 1.136 s  (24 lecturas)
+Ronda 6 completa: 16 movimientos válidos.
+
+Movimientos válidos acumulados: 104 / 104. Archivo: /home/er/IF_P03_kit/datos_replica/p03_movimientos.csv
